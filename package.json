@@ -17,12 +17,12 @@
     "load:buildings": "node scripts/load-buildings.mjs"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "^1.10.2",
-    "@playwright/test": "~1.65.2",
-    "maplibre-gl": "5.24.1",
+    "@cloudflare/vitest-plugin": "^1.12.1",
+    "@playwright/test": "~1.66.0",
+    "maplibre-gl": "5.24.2",
     "typescript": "^7.0.2",
     "vitest": "~4.1.11",
-    "wrangler": "^4.170.0"
+    "wrangler": "^4.175.0"
   },
   "packageManager": "pnpm@12.9.1"
 }
